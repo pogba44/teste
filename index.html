@@ -1,11 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Barbearia João - Profissional de Barbeiro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #444;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        section {
+            padding: 20px;
+        }
+        .about, .services, .gallery, .contact {
+            margin-bottom: 40px;
+        }
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .services ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .services li {
+            background-color: #fff;
+            margin: 10px 0;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .gallery {
+            display: flex;
+            justify-content: space-between;
+        }
+        .gallery img {
+            width: 30%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+        .contact input, .contact textarea {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
 </head>
 <body>
-    
+    <header>
+        <h1>Barbearia João</h1>
+        <p>Seu barbeiro de confiança</p>
+    </header>
+
+    <nav>
+        <a href="#about">Sobre</a>
+        <a href="#services">Serviços</a>
+        <a href="#gallery">Galeria</a>
+        <a href="#contact">Contato</a>
+    </nav>
+
+    <section id="about" class="about">
+        <h2>Sobre Mim</h2>
+        <p>Olá! Meu nome é João, sou barbeiro profissional com mais de 10 anos de experiência. Acredito que cada corte de cabelo é uma obra de arte, e o meu objetivo é proporcionar a melhor experiência para cada cliente. Trabalho com técnicas modernas e tradicionais para oferecer o melhor resultado.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Meus Serviços</h2>
+        <ul>
+            <li>Corte de cabelo masculino</li>
+            <li>Barba e bigode</li>
+            <li>Shave com navalha</li>
+            <li>Corte infantil</li>
+            <li>Desenho de barba</li>
+            <li>Tratamentos capilares</li>
+        </ul>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Galeria</h2>
+        <img src="https://via.placeholder.com/300" alt="Imagem de corte de cabelo 1">
+        <img src="https://via.placeholder.com/300" alt="Imagem de corte de cabelo 2">
+        <img src="https://via.placeholder.com/300" alt="Imagem de corte de cabelo 3">
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contato</h2>
+        <form action="mailto:joao@example.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu e-mail" required>
+            <textarea name="message" placeholder="Deixe sua mensagem" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Barbearia João - Todos os direitos reservados</p>
+    </footer>
 </body>
 </html>
